@@ -1,0 +1,6 @@
+name,age,salary,department
+Alice,29,60000,Engineering
+Bob,34,72000,Sales
+Charlie,,50000,Engineering
+Diana,41,,HR
+Ethan,28,52000,Sales
